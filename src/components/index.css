@@ -1,0 +1,39 @@
+@import '@fontsource/inter/300.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/inter/800.css';
+@import '@fontsource/inter/900.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --black: #080C0C;
+  --surface: #0f1414;
+  --card: #141a1a;
+  --border: #1e2a2a;
+  --green-deep: #163832;
+  --green-mid: #235347;
+  --green-sage: #8EB69B;
+  --green-mint: #DAF1DE;
+  --text-primary: #E8EDEC;
+  --text-muted: #6B8080;
+  --text-dim: #3D5050;
+  --font: 'Inter', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--black);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--green-mid); color: var(--green-mint); }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--green-mid); border-radius: 2px; }
