@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 
-
 const steps = [
   {
     num: "01",
@@ -9,9 +8,19 @@ const steps = [
     desc: "Understanding user needs, pain points, and business goals through interviews, surveys, and competitive analysis.",
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="18" cy="18" r="10" stroke="#8EB69B" strokeWidth="1.8"/>
-        <path d="M26 26l6 6" stroke="#8EB69B" strokeWidth="1.8" strokeLinecap="round"/>
-        <path d="M14 18h8M18 14v8" stroke="#8EB69B" strokeWidth="1.5" strokeLinecap="round"/>
+        <circle cx="18" cy="18" r="10" stroke="#8EB69B" strokeWidth="1.8" />
+        <path
+          d="M26 26l6 6"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+        <path
+          d="M14 18h8M18 14v8"
+          stroke="#8EB69B"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+        />
       </svg>
     ),
   },
@@ -21,11 +30,19 @@ const steps = [
     desc: "Mapping out user flows and structural layouts to define the experience before any visual design begins.",
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="6" y="6" width="28" height="28" rx="3" stroke="#8EB69B" strokeWidth="1.8"/>
-        <rect x="11" y="11" width="10" height="7" rx="1.5" fill="#235347"/>
-        <rect x="11" y="22" width="18" height="2.5" rx="1.25" fill="#163832"/>
-        <rect x="11" y="27" width="12" height="2.5" rx="1.25" fill="#163832"/>
-        <rect x="24" y="11" width="5" height="7" rx="1.5" fill="#163832"/>
+        <rect
+          x="6"
+          y="6"
+          width="28"
+          height="28"
+          rx="3"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+        />
+        <rect x="11" y="11" width="10" height="7" rx="1.5" fill="#235347" />
+        <rect x="11" y="22" width="18" height="2.5" rx="1.25" fill="#163832" />
+        <rect x="11" y="27" width="12" height="2.5" rx="1.25" fill="#163832" />
+        <rect x="24" y="11" width="5" height="7" rx="1.5" fill="#163832" />
       </svg>
     ),
   },
@@ -35,10 +52,10 @@ const steps = [
     desc: "Crafting pixel-perfect, visually engaging interfaces with a strong design system and consistent language.",
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8" y="8" width="10" height="10" rx="5" fill="#235347"/>
-        <rect x="22" y="8" width="10" height="10" rx="2" fill="#163832"/>
-        <rect x="8" y="22" width="10" height="10" rx="2" fill="#163832"/>
-        <rect x="22" y="22" width="10" height="10" rx="5" fill="#235347"/>
+        <rect x="8" y="8" width="10" height="10" rx="5" fill="#235347" />
+        <rect x="22" y="8" width="10" height="10" rx="2" fill="#163832" />
+        <rect x="8" y="22" width="10" height="10" rx="2" fill="#163832" />
+        <rect x="22" y="22" width="10" height="10" rx="5" fill="#235347" />
       </svg>
     ),
   },
@@ -48,10 +65,29 @@ const steps = [
     desc: "Building interactive, clickable prototypes in Figma to simulate the real experience before development.",
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="10" y="6" width="14" height="22" rx="3" stroke="#8EB69B" strokeWidth="1.8"/>
-        <circle cx="17" cy="31" r="2" fill="#8EB69B"/>
-        <path d="M28 14l4 4-4 4" stroke="#8EB69B" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
-        <path d="M24 18h8" stroke="#8EB69B" strokeWidth="1.8" strokeLinecap="round"/>
+        <rect
+          x="10"
+          y="6"
+          width="14"
+          height="22"
+          rx="3"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+        />
+        <circle cx="17" cy="31" r="2" fill="#8EB69B" />
+        <path
+          d="M28 14l4 4-4 4"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M24 18h8"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
       </svg>
     ),
   },
@@ -61,9 +97,25 @@ const steps = [
     desc: "Validating designs through user testing, collecting feedback, and iterating until the experience is right.",
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M10 20c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10" stroke="#8EB69B" strokeWidth="1.8" strokeLinecap="round"/>
-        <path d="M14 26l4-4 3 3 5-6" stroke="#8EB69B" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
-        <path d="M6 20h4" stroke="#8EB69B" strokeWidth="1.5" strokeLinecap="round"/>
+        <path
+          d="M10 20c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+        <path
+          d="M14 26l4-4 3 3 5-6"
+          stroke="#8EB69B"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M6 20h4"
+          stroke="#8EB69B"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+        />
       </svg>
     ),
   },
@@ -77,11 +129,18 @@ export default function Process() {
     const ctx = gsap.context(() => {
       gsap.from(".process__header > *", {
         scrollTrigger: { trigger: ".process__header", start: "top 88%" },
-        y: 30, opacity: 0, duration: 0.7, stagger: 0.12,
+        y: 30,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.12,
       });
       gsap.from(".proc-step", {
         scrollTrigger: { trigger: ".process__track", start: "top 82%" },
-        x: 60, opacity: 0, duration: 0.7, stagger: 0.12, ease: "power3.out",
+        x: 60,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.12,
+        ease: "power3.out",
       });
 
       // Animate the connector line
@@ -105,7 +164,8 @@ export default function Process() {
             My Design <span className="process__heading-accent">Process</span>
           </h2>
           <p className="process__sub">
-            A structured yet flexible approach that puts users at the center of every decision.
+            A structured yet flexible approach that puts users at the center of
+            every decision.
           </p>
         </div>
 
